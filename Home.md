@@ -1,1 +1,4 @@
-Welcome to the ScheduleChangesItems wiki!
+**Ты находишься на главной странице ScheduleChangesItems wiki**
+* Об расширении .txtpoint и о его тегах
+
+* Краткое руководство по использованию
